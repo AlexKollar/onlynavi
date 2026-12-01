@@ -2,7 +2,7 @@
  "playlist": "Navi's Super Hacker Mix",
  "url": "https://open.spotify.com/playlist/7C3XSKZH5FcAF9CH5PLwSl",
  "epoch": 1795222078,
- "cycleSeconds": 9696,
+ "cycleSeconds": 11201,
  "tracks": [
   {
    "title": "Gone",
@@ -237,6 +237,42 @@
    "artist": "RŮDE",
    "seconds": 206,
    "spotify": "0ytvsZOerGzUWfHXVT2Sgy"
+  },
+  {
+   "title": "Think",
+   "artist": "Kaleida",
+   "seconds": 239,
+   "spotify": "41cfcuJvcTNCgv3doWGXFb"
+  },
+  {
+   "title": "Chippin' In",
+   "artist": "Damian Ukeje, P.T. Adamczyk, Kerry Eurodyne",
+   "seconds": 216,
+   "spotify": "3GR6MLpg7XXplpaXYyzoXa"
+  },
+  {
+   "title": "Blue Monday",
+   "artist": "HEALTH",
+   "seconds": 286,
+   "spotify": "08aOcUt5qOBXZbZx6BsHdA"
+  },
+  {
+   "title": "Black Dog",
+   "artist": "SAMURAI",
+   "seconds": 264,
+   "spotify": "5Ln8eNkYC9to99zsPEZbS2"
+  },
+  {
+   "title": "FCKD",
+   "artist": "Hyper, Mark Arn",
+   "seconds": 206,
+   "spotify": "6w9zusNDxi0gmcH6FrHRtE"
+  },
+  {
+   "title": "Belgrade",
+   "artist": "Battle Tapes",
+   "seconds": 294,
+   "spotify": "1c0NQgAna1jQeHO3FkXdb7"
   }
  ]
 }

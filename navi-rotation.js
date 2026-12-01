@@ -30,7 +30,7 @@ var NAVI_PLAYLIST_URL = "https://open.spotify.com/playlist/7C3XSKZH5FcAF9CH5PLwS
 
 var NAVI_PLAYLIST = {
   epoch: 1795222078, // epoch = the moment v0.6.12e published (Alex's ruling, #346) — frozen, never re-stamped
-  cycleSeconds: 9696,
+  cycleSeconds: 11201,
   tracks: [
     { title: "Gone", artist: "SIERRA VEINS", seconds: 216, spotify: "2hdhMoaEpzenU9vGtAuWwF" },
     { title: "Magnum Bullets", artist: "Night Runner, Dan Avidan", seconds: 243, spotify: "2FGWXLeSSVWZlf7sh5A6te" },
@@ -70,7 +70,13 @@ var NAVI_PLAYLIST = {
     { title: "Obsession", artist: "See-Saw", seconds: 271, spotify: "1oiPuBrYrEv3XFjwahsYlY" },
     { title: "Kiss me sunlights", artist: "Heart of Air", seconds: 229, spotify: "0YdKqjfAgGFa9NccgZOTwG" },
     { title: "Chain", artist: "BACK-ON", seconds: 220, spotify: "4c54eOtyzV55BsLo2mUwyd" },
-    { title: "Eternal Youth", artist: "R\u016eDE", seconds: 206, spotify: "0ytvsZOerGzUWfHXVT2Sgy" }
+    { title: "Eternal Youth", artist: "R\u016eDE", seconds: 206, spotify: "0ytvsZOerGzUWfHXVT2Sgy" },
+    { title: "Think", artist: "Kaleida", seconds: 239, spotify: "41cfcuJvcTNCgv3doWGXFb" },
+    { title: "Chippin' In", artist: "Damian Ukeje, P.T. Adamczyk, Kerry Eurodyne", seconds: 216, spotify: "3GR6MLpg7XXplpaXYyzoXa" },
+    { title: "Blue Monday", artist: "HEALTH", seconds: 286, spotify: "08aOcUt5qOBXZbZx6BsHdA" },
+    { title: "Black Dog", artist: "SAMURAI", seconds: 264, spotify: "5Ln8eNkYC9to99zsPEZbS2" },
+    { title: "FCKD", artist: "Hyper, Mark Arn", seconds: 206, spotify: "6w9zusNDxi0gmcH6FrHRtE" },
+    { title: "Belgrade", artist: "Battle Tapes", seconds: 294, spotify: "1c0NQgAna1jQeHO3FkXdb7" }
   ]
 };
 
