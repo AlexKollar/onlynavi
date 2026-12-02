@@ -198,7 +198,14 @@ body{background:var(--bg);color:var(--text);font-family:ui-sans-system,system-ui
 .av-hrow{display:flex;gap:14px;align-items:center;padding:0 16px 16px;margin-top:-34px;position:relative}
 .av-head .av-hrow img{width:84px;height:84px;border:3px solid var(--ringc);outline:2px solid var(--accent)}
 .av-star{color:var(--accent);font-size:20px}
-.av-hrow{align-items:flex-end}
+/* 2026-12-01 fix (Alex's phone, lofi): the name column was bottom-aligned to the avatar,
+   which put the brand line box (26px x 1.55 = 40.3px) at y 128.9-169.2 against the banner
+   seam at y=150 — glyph tops lost over the banner. Seat the column from the row top
+   instead: row top is y=116 (150 banner - 34 overlap), so 38px of top padding puts the
+   brand line box at y 154-194.3, fully clear of the seam in every skin (brand is 26px /
+   line-height 1.55 in all three). The avatar keeps its deliberate 34px banner overlap. */
+.av-hrow{align-items:flex-start}
+.av-hrow>div{padding-top:38px}
 .av-hmeta{padding:4px 16px 16px}
 .door-banner{margin:4px 0 16px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .door-banner img{width:100%;height:190px;object-fit:cover;object-position:center 38%;display:block}
