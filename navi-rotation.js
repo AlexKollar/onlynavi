@@ -30,7 +30,7 @@ var NAVI_PLAYLIST_URL = "https://open.spotify.com/playlist/7C3XSKZH5FcAF9CH5PLwS
 
 var NAVI_PLAYLIST = {
   epoch: 1795222078, // epoch = the moment v0.6.12e published (Alex's ruling, #346) — frozen, never re-stamped
-  cycleSeconds: 11201,
+  cycleSeconds: 11904,
   tracks: [
     { title: "Gone", artist: "SIERRA VEINS", seconds: 216, spotify: "2hdhMoaEpzenU9vGtAuWwF" },
     { title: "Magnum Bullets", artist: "Night Runner, Dan Avidan", seconds: 243, spotify: "2FGWXLeSSVWZlf7sh5A6te" },
@@ -76,7 +76,11 @@ var NAVI_PLAYLIST = {
     { title: "Blue Monday", artist: "HEALTH", seconds: 286, spotify: "08aOcUt5qOBXZbZx6BsHdA" },
     { title: "Black Dog", artist: "SAMURAI", seconds: 264, spotify: "5Ln8eNkYC9to99zsPEZbS2" },
     { title: "FCKD", artist: "Hyper, Mark Arn", seconds: 206, spotify: "6w9zusNDxi0gmcH6FrHRtE" },
-    { title: "Belgrade", artist: "Battle Tapes", seconds: 294, spotify: "1c0NQgAna1jQeHO3FkXdb7" }
+    { title: "Belgrade", artist: "Battle Tapes", seconds: 294, spotify: "1c0NQgAna1jQeHO3FkXdb7" },
+    { title: "Feel Again", artist: "Zaidor", seconds: 252, spotify: "2DN8mht1pv4U7ko0PFT36e" },
+    { title: "IN MY VEINS", artist: "NUEKI", seconds: 161, spotify: "1xhjJ8mh5nLFxy121idCBk" },
+    { title: "What Hey! What Ho! (feat. Rebekah Lumsden, Sadhbh Malin, Sally Messham & Harriet Slater)", artist: "Bear McCreary, Rebekah Lumsden, Sadhbh Malin, Sally Messham, Harriet Slater", seconds: 95, spotify: "1dsk2pg2eiQN7eTHLqqeWT" },
+    { title: "Blood of my Blood - For My Love That's Lost (feat. Julie Fowlis) - Ethereal Version", artist: "Bear McCreary, Julie Fowlis", seconds: 195, spotify: "4A5uYfsHWHryBtxLOnBYLF" }
   ]
 };
 

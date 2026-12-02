@@ -2,7 +2,7 @@
  "playlist": "Navi's Super Hacker Mix",
  "url": "https://open.spotify.com/playlist/7C3XSKZH5FcAF9CH5PLwSl",
  "epoch": 1795222078,
- "cycleSeconds": 11201,
+ "cycleSeconds": 11904,
  "tracks": [
   {
    "title": "Gone",
@@ -273,6 +273,30 @@
    "artist": "Battle Tapes",
    "seconds": 294,
    "spotify": "1c0NQgAna1jQeHO3FkXdb7"
+  },
+  {
+   "title": "Feel Again",
+   "artist": "Zaidor",
+   "seconds": 252,
+   "spotify": "2DN8mht1pv4U7ko0PFT36e"
+  },
+  {
+   "title": "IN MY VEINS",
+   "artist": "NUEKI",
+   "seconds": 161,
+   "spotify": "1xhjJ8mh5nLFxy121idCBk"
+  },
+  {
+   "title": "What Hey! What Ho! (feat. Rebekah Lumsden, Sadhbh Malin, Sally Messham & Harriet Slater)",
+   "artist": "Bear McCreary, Rebekah Lumsden, Sadhbh Malin, Sally Messham, Harriet Slater",
+   "seconds": 95,
+   "spotify": "1dsk2pg2eiQN7eTHLqqeWT"
+  },
+  {
+   "title": "Blood of my Blood - For My Love That's Lost (feat. Julie Fowlis) - Ethereal Version",
+   "artist": "Bear McCreary, Julie Fowlis",
+   "seconds": 195,
+   "spotify": "4A5uYfsHWHryBtxLOnBYLF"
   }
  ]
 }
