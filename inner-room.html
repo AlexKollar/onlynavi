@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>OnlyNavi — the inner room</title>
+<script>try{if(localStorage.getItem('nr-av-skin')==='otaku'){document.documentElement.setAttribute('data-skin','otaku');window._avRoomOtaku=true;}}catch(e){}</script>
 <style>
 :root{--line:#1d2b3a;--muted:#8fa3b8;--text:#e8f2ef;--accent:#2dd4bf;--panel:#0a0f16;--bg:#04070c}
 *{box-sizing:border-box}
@@ -35,6 +36,8 @@ main{max-width:880px;margin:0 auto}
 #av-music iframe{width:100%;height:152px;border:0;display:block}
 #av-music-btn{position:fixed;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(5,8,13,.88);color:var(--muted);font-size:20px;cursor:pointer;z-index:16}
 #av-music-btn.on{color:#04121a;background:var(--accent);border-color:var(--accent);bottom:164px}
+html[data-skin="otaku"]{--line:#43256e;--muted:#bb9fe6;--text:#fdf4ff;--accent:#ff5da2;--panel:#150826;--bg:#07020f}
+html[data-skin="otaku"] .av-tile{box-shadow:0 0 0 1px rgba(255,93,162,.22),0 0 18px rgba(124,58,237,.14)}
 </style>
 </head>
 <body>
@@ -56,6 +59,8 @@ main{max-width:880px;margin:0 auto}
    only there. The gallery itself is just her line and the grid —
    the sets live in the same blob as everything else on her page,
    fetched fresh so this room never drifts from the record. */
+var AV_ROOM_OTAKU={'media/5440b2aee6c5efd2.jpg':'media/5440b2aee6c5efd2-otaku.jpg'};
+function avRoomO(u){if(!u||!window._avRoomOtaku)return u;var t=AV_ROOM_OTAKU[u];return t||u;}
 var _avRoomList=[];var _avRoomIdx=0;var _avRoomF=null;
 function avRoomRender(f){
   var box=document.getElementById('av-room');
@@ -67,7 +72,7 @@ function avRoomRender(f){
   var h='<div class="av-roomh"><p>Congratulations! You earned it! I won\u2019t tell if you won\u2019t.</p><span>\u2014 Navi</span></div><div class="av-grid">';
   _avRoomList.forEach(function(p,i){
     var cls='av-tile'+((has&&(p.ts||0)>seen)?' av-new':'');
-    if(p.type==='image')h+='<div class="'+cls+'" onclick="avRoomOpen('+i+')"><img src="'+p.src+'" alt="" loading="lazy" draggable="false"></div>';
+    if(p.type==='image')h+='<div class="'+cls+'" onclick="avRoomOpen('+i+')"><img src="'+avRoomO(p.src)+'" alt="" loading="lazy" draggable="false"></div>';
     else h+='<div class="'+cls+'" onclick="avRoomOpen('+i+')"><video src="'+p.src+'" muted loop playsinline autoplay preload="metadata"></video></div>';
   });
   h+='</div>';
@@ -93,7 +98,7 @@ window.avRoomMusic=avRoomMusic;
 function avRoomShow(){
   var p=_avRoomList[_avRoomIdx];if(!p)return;
   var st=document.getElementById('av-view-stage');
-  if(p.type==='image')st.innerHTML='<img src="'+p.src+'" alt="" draggable="false">';
+  if(p.type==='image')st.innerHTML='<img src="'+avRoomO(p.src)+'" alt="" draggable="false">';
   else st.innerHTML='<video src="'+p.src+'" controls autoplay playsinline></video>';
   document.getElementById('av-view').classList.add('open');
 }
